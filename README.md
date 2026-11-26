@@ -12,7 +12,7 @@
 
 **Next.js 16 · React 19 · TypeScript · Supabase (Postgres + RLS) · Tailwind v4 · Three.js · Vercel**
 
-👉 **[classplus-nine.vercel.app](https://classplus-nine.vercel.app)**
+👉 **[classplus-nine.vercel.app](https://classplus-nine.vercel.app)** · 💻 **[ซอร์สโค้ด](https://github.com/ssahtam/classplus)**
 
 ---
 
